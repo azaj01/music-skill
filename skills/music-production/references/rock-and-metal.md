@@ -38,7 +38,7 @@ Settle these from the request; what it leaves open is decided after the piece's 
 - **Tuning.** The distorted guitar banks reach down to B1 (MIDI 35). So standard tuning (E2, MIDI 40), drop D (D2, 38), drop C (C2, 36) and a seven-string's low B (B1, 35) all play on recorded samples; nothing lower does. The bass plays an octave below: D1 is MIDI 26.
   - How low metal's guitars were tuned, in ten isolated guitar tracks for each decade (Herbst 2017a): tuning down was uncommon until death metal spread in the 1990s. The 1980s tracks: six in standard tuning, three a semitone down, one two. The 1990s thrash tracks: seven standard, three down one to three semitones. The 2000s death metal tracks: three to five semitones down, most around C or B. The 2010s: between B and A♭, and the bass goes down with the guitars.
 - **Weight.** A clean or a distorted verse; one distorted guitar or a wall of four.
-- **The lead.** A lead guitar, or another instrument in the singer's place ([anime-opening.md](anime-opening.md)).
+- **The lead.** A lead guitar, as guitar-led rock instrumentals have it, or another instrument; a J-pop band cue may pass the melody between instruments and keeps the guitars on their band roles ([anime-opening.md](anime-opening.md), The melody).
 - **Ending.** One of:
   - a last hit, cut short;
   - a held chord under cymbals and a drum roll, closed by one more hit;
@@ -136,7 +136,7 @@ What a rhythm guitar plays is a choice among several ways of playing. The source
   - Written: every sounding stroke a `shape` of short notes on the upper strings, every scratch the same strings with `"mute": "dead"`; `musiclib.expression` with `{"strum": 4, "strum_grid": 0.25}` moves the hand down and up on the sixteenths ([performance-and-mix.md](performance-and-mix.md)).
 - **Octaves.** The same note on two strings an octave apart thickens a line without adding to the harmony (Clay 2013). The string between the two is kept quiet: the fretting hand's first finger rests against it while the pick strums across all three. A phrase in octaves moves the hand along the neck a great deal. Clay shows them as rhythmic punches with the band and as the answer to a phrase first played in single notes.
   - Written, in standard tuning: `part.shape(bar, beat, [(5, f), (3, f + 2)], beats)`; the same offsets from string 6, and from strings 4 and 3 the upper note three frets up instead of two. The damped string between them gives a click under the strum: add it on the string next below the root's, at the root's fret (`part.fret(bar, beat, 4, f, beats, mute='dead')` for the shape from string 5), or leave it out for two strings sounded alone. In drop D the sixth string's octave on string 4 lies on the same fret: `[(6, f), (4, f)]`.
-- **Chords left to ring, note by note.** No source read. In the skill: each note of the chord on its own string, written as long as it should ring; a string's note stops when that string is struck again and the others ring on. `clean` or `edge`, with the part's effects after the amplifier (below).
+- **Chords left to ring, note by note.** The chord's notes struck one at a time, the earlier ones left ringing: in Japanese guitar teaching, an arpeggio for intros and verses, ballads above all, on an electric guitar clean or lightly crunched, often with delay or reverb, under the voice rather than against it (UtaTen 2022, a practitioner page). Open strings ring through chord changes as a mark of rhythm-guitar playing, and an open string kept as a pedal under a shape that moves gives sevenths, ninths and elevenths from the hand's position; one routine keeps open-string chords in the verse and barre or power chords in the chorus, another the reverse (Koozin 2011, ¶11-16). In the skill: each note of the chord on its own string, written as long as it should ring; a string's note stops when that string is struck again and the others ring on. `clean` or `edge`, with the part's effects after the amplifier (below); the chord's added notes on their strings as they lie under the hand.
 - **The lead.** Bends and vibrato: [performance-and-mix.md](performance-and-mix.md) (Grimes 2014). `performance.bend` acts on the whole part, so a bent note is written while no other string of the part rings. A lead whose notes are joined with `performance.legato` is written without `strings`, since a part played by string takes no legato; a lead played by string strikes every note, and its bends and slides do the joining.
 - **An intro that builds.** Almost every song of Hudson's (2021) corpus begins by building the riff up an instrument at a time, a way of starting found across popular music (Attas 2015, in Hudson 2021): one guitar plays the riff alone, and after one or two repetitions the others enter, together or one by one, often first only on accents. The first guitar may stand hard to one side, the band's entry filling the image (Smialek 2016, in Hudson 2021); on recordings since the 1970s, intros and breaks leave one side's guitar alone, and the other side's entry heightens the wall of sound (Herbst 2017a).
 
@@ -238,7 +238,7 @@ The table is an example plan. Build by addition toward the chorus (McAdams, Good
 - **Reverb.** This skill's starting point: the rhythm guitars dry or in a short room (`reverb_db` −24 or lower), the lead on the plate and the delay. Parts at the back of a mix are more reverberant than parts in front (White 2009).
 - **Brightness.** Cymbals and distorted guitars put far more energy above 2.5 kHz than strings or piano do. `analyze` should show it ([anime-opening.md](anime-opening.md)).
 - **Loudness.** Use the bus chain with `glue` at −14 LUFS, Spotify's playback level ([pop-and-ballad.md](pop-and-ballad.md)).
-- **The lead's level.** Check `lead_minus_accompaniment` in `analyze`, and find what masks the lead by muting the other parts one at a time (Senior 2018).
+- **The lead's level.** Check `lead_presence` in `analyze` (`lead_minus_accompaniment_level_db`, in the sections where the lead sounds in five analysis frames or more: [outputs.md](outputs.md)), and find what masks the lead by muting the other parts one at a time (Senior 2018).
 
 ## Instruments
 
@@ -262,7 +262,7 @@ Probe a preset before building a part on it ([soundbank-measurements.md](soundba
 | Mushy chugs | long gates; chugs on the open-chord part; reverb | a muted part of its own with short gates and a lower `lowpass`; no reverb |
 | A machine-gun double kick | one velocity; no click | alternating velocities; the kick's 2–8 kHz |
 | Riffs that do not hit | the guitars, bass and kick not in unison; loose timing | the same rhythm in all three; small deviation |
-| The lead disappears | the lead in the rhythm guitars' register; too little level | the lead an octave higher; delay and plate; `lead_minus_accompaniment` |
+| The lead disappears | the lead in the rhythm guitars' register; too little level | the lead an octave higher; delay and plate; `lead_presence` in `analyze` (`lead_minus_accompaniment_level_db`, where the lead sounds in five analysis frames or more) |
 | Generic | the same chug and the same backbeat throughout | a riff of its own as the hook; a breakdown or a half-time section; a chord change on an unexpected beat |
 
 ## Sources
@@ -285,6 +285,8 @@ Probe a preset before building a part on it ([soundbank-measurements.md](soundba
 - Mynett, M. (2017). *Metal Music Manual: Producing, Engineering, Mixing, and Mastering Contemporary Heavy Music*. Routledge.
 - de Clercq, T. and Temperley, D. (2011). [A corpus analysis of rock harmony](https://doi.org/10.1017/S026114301000067X). *Popular Music* 30(1), 47–70.
 - Biamonte, N. (2010). Triadic modal and pentatonic patterns in rock music. *Music Theory Spectrum* 32(2), 95–110.
+- Koozin, T. (2011). [Guitar Voicing in Pop-Rock Music: A Performance-Based Analytical Approach](https://mtosmt.org/issues/mto.11.17.3/mto.11.17.3.koozin.php). *Music Theory Online* 17(3).
+- Live UtaTen editorial team (2022). [How to play guitar arpeggios](https://utaten.com/live/guitar-arpeggio/) (in Japanese; title translated). UtaTen, 10 March 2022, updated 29 December 2022. A sponsored practitioner page.
 - Temperley, D. (2007). [The melodic–harmonic 'divorce' in rock](https://doi.org/10.1017/S0261143007001249). *Popular Music* 26(2), 323–342.
 - Gamble, S. (2019). Breaking down the breakdown in twenty-first-century metal. *Metal Music Studies* 5(3), 337–354. doi:10.1386/mms.5.3.337_1
 - Pieslak, J. (2007). Re-casting metal: rhythm and meter in the music of Meshuggah. *Music Theory Spectrum* 29(2), 219–245.
