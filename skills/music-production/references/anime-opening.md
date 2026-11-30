@@ -24,7 +24,7 @@ Japanese songwriting names the sections A-melo (verse), B-melo (the pre-chorus) 
 - 100 of 108 (92.6%) used a single intro–verse–prechorus–chorus rotation lasting about 90 seconds;
 - in the opening Li presents as the archetype, the verse and the chorus close on authentic cadences and the prechorus on a half cadence (one example, not a count of the corpus);
 - section lengths varied widely around the often-quoted 16 + 8 + 16 bars;
-- most had no postchorus: 59 of the 100 by the counts of Li's Example 2.3 (his text gives 61%).
+- most had no postchorus: 59 of the 100 by the counts of Li's Example 2.3 (the text gives 61%).
 
 An example TV-size layout:
 
@@ -47,7 +47,7 @@ At 170 BPM a 4/4 bar lasts 1.41 s, so 64 bars take 90 s; at 150 BPM, 56 bars do.
 - a harmonic progression that leaves the verse's tonic;
 - sometimes a held pause just before the chorus.
 
-In the opening Li presents as archetypal the prechorus closes on a half cadence. Across his 100 openings it ends most often on III, the dominant of vi (41), or on V (28), our count from his appendix.
+In the opening Li presents as archetypal the prechorus closes on a half cadence. Across the 100 openings it ends most often on III, the dominant of vi (41), or on V (28), our count from the appendix.
 
 **The chorus** is more intense than the verse: a fuller or busier texture, a higher melody, or both (Summach 2012, in Open Music Theory). A two-part chorus states its idea twice, the halves beginning alike and ending differently (aa′; Open Music Theory, Melody and Phrasing).
 
@@ -55,7 +55,7 @@ In the opening Li presents as archetypal the prechorus closes on a half cadence.
 
 - The **royal road progression**, IV–V–iii–vi (often IVmaj7–V7–iii7–vi), is widely described as the typical J-pop chorus progression since the 1990s, and Ramage (2023) studies it as a distinctive feature of modern Japanese popular music. Starting the chorus on IV keeps the tonic back for the cadence. His counts are not repeated here (the article was read only in summary), so treat it as one strong option, not a rule.
 - Pop's four-chord schemas are in [pop-and-ballad.md](pop-and-ballad.md).
-- **Modulation** is a choice the piece makes, not the style's default: most openings keep one key. Where one modulates, the minor third is the commonest move, more than the stepwise "pump-up" of Western pop. Li's 100 openings are TV-size, one rotation of about 90 seconds; the figures marked "ours" are our count from his appendix:
+- **Modulation** is a choice the piece makes, not the style's default: most openings keep one key. Where one modulates, the minor third is the commonest move, more than the stepwise "pump-up" of Western pop. Li's 100 openings are TV-size, one rotation of about 90 seconds; the figures marked "ours" are our count from the appendix:
   - 59 kept one key; 41 modulated, 21 of them more than once (12 of those 21 undo the first move: ours);
   - of the 72 modulations, 38 moved a minor third (20 down, 18 up: ours) and 14 a step up; the rest a step down (9), a fourth or fifth (7), a major third (3) or a tritone (1) (ours);
   - 33 of the 72 fell at the prechorus–chorus boundary, 13 between verse and prechorus and 12 between intro and verse; a modulating prechorus often drives to a half cadence in the new key (Li's note 32);
@@ -133,7 +133,7 @@ The guitar and bass rows are ways of playing, not a rule. Open-string chords in 
   - So a band cue should show far more energy above 2.5 kHz in `analyze` than a strings-and-harp loop.
   - If the 2.5–6 kHz and 6–16 kHz bands still hold only a fraction of a percent, look for the cause before reaching for EQ: hi-hat and cymbal levels, a low `lowpass` on the guitars or the reverb returns, or a lead with no presence.
 - **Guitars.** High-pass the rhythm guitars so the bass owns the low end, and tame distortion's fizz with a low-pass ([rock-and-metal.md](rock-and-metal.md) gives the practitioners' starting points; a part through `mix.amp` needs no such low-pass, its loudspeaker filter falls away above 5 kHz).
-- **Each part's processing.** `studio.py effects --role <role> --style jpop/anime-opening` lists first what the rock family's map documents for the drums, bass and rhythm guitars and the pop family's for the keyboards and the lead, which the J-pop map borrows ([style-map-jpop.md](style-map-jpop.md), Processing); where Surge XT Effects is installed, SKILL.md's step 6 prefers Surge XT's or an Airwindows algorithm's effects for a part's character.
+- **Each part's processing.** `studio.py effects --role <role> --style jpop/anime-opening` lists first what the rock family's map documents for the drums, bass and rhythm guitars and the pop family's for the keyboards and the lead, which the J-pop map borrows ([style-map-jpop.md](style-map-jpop.md), Processing); where Surge XT Effects is installed, [processing.md](processing.md), step 6's guide, prefers Surge XT's or an Airwindows algorithm's effects for a part's character.
 - **The melody sits on top.** Read `lead_presence` in `analyze` (in each section where the lead sounds in five analysis frames or more, its `lead_minus_accompaniment_level_db` and `masked_share_pct`; read them with a default, since another section has only `lead_active_frames` and a piece without a lead or without accompaniment has no rows at all: [outputs.md](outputs.md)); to find what masks the melody, see the piano bullets in [The melody](#the-melody).
 - **Loudness.** Deliver at −14 LUFS, Spotify's playback level ([pop-and-ballad.md](pop-and-ballad.md)).
 
@@ -164,6 +164,10 @@ Probe a preset before building a part on it ([soundbank-measurements.md](soundba
 | Shrill or strained | the melody near the top of the voice it could stand for in every section; sparkle (glockenspiel, mark tree, tambourine, a high piano doubling) and brightening EQ by default | the verse near the middle of the range, the top kept for the chorus ([The melody](#the-melody)); sparkle only where the piece's words ask for it |
 | Every band cue sounds alike | power chords from start to end; one bar rhythm in every section; one drum pattern throughout; the same tone on every guitar; one key and one modulation for every piece | the key and any modulation chosen by each piece, from its instruments, its melody and its form (Harmony), the band by section (Arrangement), the patterns by section (Rhythm and drums), the tone with the voicing (Harmony), the guitars chosen by the piece's own idea (Instruments); `review` counts each rhythm and harmony part's bar rhythms and chord kinds by section, and asks `unchanging:<part>` where a chorus is played as the verse was |
 | The guitars sound thick or smeared | more drive than the voicing takes; doubled guitars each at full gain | `clean` or `edge` for colour chords; less gain on each doubled guitar than seems needed (Senior 2019) |
+
+## Vocabulary
+
+`studio.py vocabulary --style jpop/anime-opening --seed <the piece's seed>` lists what Li (2026) documents of the openings' modulations (by a minor third into the chorus, the prechorus driving to a half cadence, the pump-up into a final chorus, a postchorus returning to the verse's key), its form and harmony as Li gives them from Ramage (2023): the Royal Road progression IV(7)-V(7)-iii(7)-vi with IV as a partial tonic, the major III as the dominant of vi, and the verse-prechorus-chorus rotation of 16, 8 and 16 bars, each with what it does, when it fits and the paragraphs it rests on, in an order the seed draws; the pop family's entries (`--style pop/uptempo`) cover the band's four-chord loops. Record a device the piece uses as `vocab:<id>` in a decision. A baseline, not a limit.
 
 ## Sources
 

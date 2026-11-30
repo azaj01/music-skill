@@ -28,7 +28,7 @@ Settle these from the request; what it leaves open is decided after the piece's 
 - **Volume**: keep the level across the seam. Do not fade or thin the end to nothing unless the start builds back from it.
 - **Abruptness**: a note still sounding at the end is released at the seam, and its decay plus the reverb are folded into the loop start of `loop.wav`, so the jump continues the sound instead of cutting it. Write the first bar as the continuation of the last.
 
-`review` asks about tempo changes, pitch classes that are new after the seam, and parts entering or leaving at it. The render reports all five aspects in `report.json` under `loop.seam`. Read them one at a time, as Medina-Gray does; she deliberately does not add them into a single score.
+`review` asks about tempo changes, pitch classes that are new after the seam, and parts entering or leaving at it. The render reports all five aspects in `report.json` under `loop.seam`. Read them one at a time, as Medina-Gray does, who deliberately does not add them into a single score.
 
 **The first play** differs from the repeats.
 - With a loop from bar 1, the first play also hears the folded tail at the very start. `loop.seam.abruptness.tail_below_own_db` says how far below the opening's own music it sits.
@@ -122,6 +122,10 @@ In the reply, give:
 - the loop points in seconds and samples;
 - which file suits which engine;
 - what the checks above found at the seam; a check is not listening across it.
+
+## Vocabulary
+
+`studio.py vocabulary --style <the project's style> --seed <the piece's seed>` lists what this family's sources document so far: the aeolian cadence (♭VI-♭VII-I) as a victory fanfare, and from a study of the seams between a game's musical modules, the smooth seam and the disjunct one, a synchronized layer, an introduction into the loop and a brief cue over it, each with what makes it fit or stand apart (meter, instruments, pitch classes, volume, fades). Themes of overworlds, towns, dungeons and battles are not in it yet, and the gaps beside the list say so; the guides of the piece's other families (orchestral, electronic, rock) carry their own vocabularies.
 
 ## Sources
 

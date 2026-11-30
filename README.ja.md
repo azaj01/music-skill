@@ -31,22 +31,27 @@ https://github.com/user-attachments/assets/ec1994cd-6e44-4262-9354-a1186ff3304b
 
 ## 試聴
 
-6 つのモデルが 1 曲ずつ、いずれも xhigh effort で作った 6 曲です。どれも一回の実行で、与えたのはメッセージ一通だけでした。[6 曲共通の冒頭部分](examples/prompt.md)に数文の依頼文を続けたものです。曲名、形式、音色をエージェントが自分で決め、すべての音を書き、レビューと手直しまで自分で行っています。作業中に誰も返信しておらず、書かれた音符に人の手は入っていません。各曲のページには、引いた 12 の単語と、エージェントがそこから作った場面を載せています。
+Claude Opus 5.5 が xhigh effort で作った 9 曲です。どれも一回の実行で、与えたのはメッセージ一通だけでした。[9 曲共通の冒頭部分](examples/prompt.md)に数文の依頼文を続けたものです。曲名、形式、音色をエージェントが自分で決め、すべての音を書き、レビューと手直しまで自分で行っています。作業中に誰も返信しておらず、書かれた音符に人の手は入っていません。一つの依頼につき一度だけ作り、9 曲すべてを載せています。各曲のページには、引いた 12 の単語と、エージェントがそこから作った場面を載せています。
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-5/the-lamp-on-the-wire.mp3"><img src="docs/images/the-lamp-on-the-wire.jpg" alt="『The Lamp on the Wire』のピアノロールの一場面"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-5/the-lamp-on-the-wire.mp3">『The Lamp on the Wire』</a></b><br>アニメ映画のクライマックス、フルオーケストラ、4:43<br><sub>Claude Fable 5.2 · <a href="examples/the-lamp-on-the-wire">作り方</a></sub></td>
-<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-5/battle-reel-of-the-stork-rider.mp3"><img src="docs/images/battle-reel-of-the-stork-rider.jpg" alt="『Battle Reel of the Stork-Rider』のピアノロールの一場面"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-5/battle-reel-of-the-stork-rider.mp3">『Battle Reel of the Stork-Rider』</a></b><br>ファンタジーの戦闘曲、フォークバンド編成、2:58<br><sub>Claude Opus 5.5 · <a href="examples/battle-reel-of-the-stork-rider">作り方</a></sub></td>
-<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-5/fughetta-of-the-paper-paddock.mp3"><img src="docs/images/fughetta-of-the-paper-paddock.jpg" alt="『Fughetta of the Paper Paddock』のピアノロールの一場面"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-5/fughetta-of-the-paper-paddock.mp3">『Fughetta of the Paper Paddock』</a></b><br>チェンバロと弦楽のバロック風フゲッタ、2:28<br><sub>Claude Sonnet 5.5 · <a href="examples/fughetta-of-the-paper-paddock">作り方</a></sub></td>
+<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/noon-comes-down-the-canyon.mp3"><img src="docs/images/noon-comes-down-the-canyon.jpg" alt="『Noon Comes Down the Canyon』のピアノロールの一場面"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/noon-comes-down-the-canyon.mp3">『Noon Comes Down the Canyon』</a></b><br>インディーロックとフォークポップのバンド曲、2:36<br><sub><a href="examples/noon-comes-down-the-canyon">作り方</a></sub></td>
+<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/raft-of-lace.mp3"><img src="docs/images/raft-of-lace.jpg" alt="『Raft of Lace』のピアノロールの一場面"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/raft-of-lace.mp3">『Raft of Lace』</a></b><br>アニメ主題歌風の華麗なピアノソロ、3:14<br><sub><a href="examples/raft-of-lace">作り方</a></sub></td>
+<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/neon-cloverleaf.mp3"><img src="docs/images/neon-cloverleaf.jpg" alt="『Neon Cloverleaf』のピアノロールの一場面"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/neon-cloverleaf.mp3">『Neon Cloverleaf』</a></b><br>シンセウェイブ、夕暮れのドライブ、2:37<br><sub><a href="examples/neon-cloverleaf">作り方</a></sub></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-5/fjord-stopwatch.mp3"><img src="docs/images/fjord-stopwatch.jpg" alt="『Fjord Stopwatch』のピアノロールの一場面"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-5/fjord-stopwatch.mp3">『Fjord Stopwatch』</a></b><br>夜の読書のための lo-fi、ループ、2:32<br><sub>Claude Haiku 5.5 · <a href="examples/fjord-stopwatch">作り方</a></sub></td>
-<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-5/the-cork-boat-keeps-our-evening.mp3"><img src="docs/images/the-cork-boat-keeps-our-evening.jpg" alt="『The Cork Boat Keeps Our Evening』のピアノロールの一場面"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-5/the-cork-boat-keeps-our-evening.mp3">『The Cork Boat Keeps Our Evening』</a></b><br>歌のないスローバラード、3:33<br><sub>GPT-6 Astra · <a href="examples/the-cork-boat-keeps-our-evening">作り方</a></sub></td>
-<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-5/noon-raccoon-rooftop-run.mp3"><img src="docs/images/noon-raccoon-rooftop-run.jpg" alt="『Noon Raccoon Rooftop Run』のピアノロールの一場面"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-5/noon-raccoon-rooftop-run.mp3">『Noon Raccoon Rooftop Run』</a></b><br>アクションゲーム 1 面の 8 ビット、ループ、1:31<br><sub>GPT-6 Luna · <a href="examples/noon-raccoon-rooftop-run">作り方</a></sub></td>
+<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/heron-hour.mp3"><img src="docs/images/heron-hour.jpg" alt="『Heron Hour』のピアノロールの一場面"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/heron-hour.mp3">『Heron Hour』</a></b><br>勉強のための lo-fi、ループ、2:05<br><sub><a href="examples/heron-hour">作り方</a></sub></td>
+<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/below-the-bungalow.mp3"><img src="docs/images/below-the-bungalow.jpg" alt="『Below the Bungalow』のピアノロールの一場面"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/below-the-bungalow.mp3">『Below the Bungalow』</a></b><br>メロディックハウス、3:12<br><sub><a href="examples/below-the-bungalow">作り方</a></sub></td>
+<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/a-braid-of-three-roads.mp3"><img src="docs/images/a-braid-of-three-roads.jpg" alt="『A Braid of Three Roads』のピアノロールの一場面"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/a-braid-of-three-roads.mp3">『A Braid of Three Roads』</a></b><br>ケルト風の冒険ファンタジーのテーマ、2:41<br><sub><a href="examples/a-braid-of-three-roads">作り方</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/the-haystack-beacons.mp3"><img src="docs/images/the-haystack-beacons.jpg" alt="『The Haystack Beacons』のピアノロールの一場面"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/the-haystack-beacons.mp3">『The Haystack Beacons』</a></b><br>フルオーケストラの壮大な予告編曲、2:30<br><sub><a href="examples/the-haystack-beacons">作り方</a></sub></td>
+<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/the-florist-rows-home.mp3"><img src="docs/images/the-florist-rows-home.jpg" alt="『The Florist Rows Home』のピアノロールの一場面"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/the-florist-rows-home.mp3">『The Florist Rows Home』</a></b><br>ジャズカルテットのゆったりしたスウィング、2:34<br><sub><a href="examples/the-florist-rows-home">作り方</a></sub></td>
+<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/halftime-at-dusk.mp3"><img src="docs/images/halftime-at-dusk.jpg" alt="『Halftime at Dusk』のピアノロールの一場面"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/halftime-at-dusk.mp3">『Halftime at Dusk』</a></b><br>やさしいピアノソロ、2:33<br><sub><a href="examples/halftime-at-dusk">作り方</a></sub></td>
 </tr>
 </table>
 
-楽曲と録音は CC0 です。録音は MP3 ファイルで、リリース [examples-5](https://github.com/owoevan-dev/music-skill/releases/tag/examples-5) にあります。[Before and after](examples/before-after) は短い曲の音を一つ変え、レンダリングの中で一緒に変わったものを `compare` ですべて示します。そのパート、そのバス、リバーブの残響、マスターです。
+楽曲と録音は CC0 です。録音は MP3 ファイルで、リリース [examples-6](https://github.com/owoevan-dev/music-skill/releases/tag/examples-6) にあります。0.7.0 の 6 曲（モデルごとに 1 曲）はリリース [examples-5](https://github.com/owoevan-dev/music-skill/releases/tag/examples-5) にあります。[Before and after](examples/before-after) は短い曲の音を一つ変え、レンダリングの中で一緒に変わったものを `compare` ですべて示します。そのパート、そのバス、リバーブの残響、マスターです。
 
 ## クイックスタート
 
@@ -63,7 +68,7 @@ https://github.com/user-attachments/assets/ec1994cd-6e44-4262-9354-a1186ff3304b
 
    > RPG の町のテーマを 1 分のループで書いて。リコーダーとハープに、やわらかい弦を添えて。
 
-MP3 と WAV、MIDI、パートごとのステム、足し合わせるとミックスになるバスとリバーブのリターン、プロジェクトファイルが手に入ります。24 スレッドのノート PC では、上のサンプル曲を一からレンダリングして、1 曲あたり 25 秒（フゲッタとチップチューン）から 156 秒（57 パートの映画音楽）でした。
+MP3 と WAV、MIDI、パートごとのステム、足し合わせるとミックスになるバスとリバーブのリターン、プロジェクトファイルが手に入ります。
 
 > **ゲームを作っていますか？** [sfx-skill](https://github.com/owoevan-dev/sfx-skill) は同じやり方で効果音をデザインします。どの音も編集できるレイヤーでできていて、音声生成モデルは使わず、Godot、Unity、Unreal、Roblox、Web 向けに書き出せます。
 
@@ -71,7 +76,7 @@ MP3 と WAV、MIDI、パートごとのステム、足し合わせるとミッ�
 
 | | テキストから音楽を作るモデル | music-skill |
 |---|---|---|
-| 音を一つ変える | 曲全体か一部分を生成し直す | その音を書き換え、そのパートだけを演奏し直す |
+| 音を一つ変える | 曲全体か一部分を生成し直す | その音を書き換える。影響のないパートはキャッシュを使う |
 | 手に入るもの | 音声ファイル | 音声、MIDI、パートごとのステム、プロジェクト |
 | 音の出どころ | モデルの内部 | 録音された実在の楽器とシンセサイザー、それぞれライセンスを明記 |
 | シーンやステージに合わせる | おおよそ | 小節単位：ループ位置、ヒットポイント、正確な長さ |
@@ -91,14 +96,14 @@ Claude などのエージェントがすでに動画を編集したりゲーム�
 <details>
 <summary><b>6 つのステップの詳細</b></summary>
 
-1. **書く**：エージェントはまず依頼の内容を確定し、それからこの曲のために 12 の単語を無作為に引いて、依頼と 12 語すべてを一つのまとまり（ひとつの場面や物語）に結びつけます。依頼が決めていないこと、つまり曲名、形式、音色は、このまとまりが決めます。次に計画（何がこの曲らしさか、山場はどこで何によって作るか、各セクションで何をするか）を書き、それからプロジェクトファイルを書きます。各音の音高と長さは譜面に、弾き方（ベロシティ、タイミング、離すタイミング）は別に記録します。長めの曲は、エージェントが書く短い Python スクリプトで生成するのが普通です。ボイシングやベースライン、ドラムのパターンが読みやすく、直しやすくなります。`studio.py start` がその最初の版を書きます。セクションとパートには名前が付き、各パートの楽器はインストール済みの音源から選ばれ、帳簿付けは小さなビルダーが受け持ちます（変わらない音符の ID、各音の弾き方、各音がその楽器のサンプルのある鍵に収まっているかの確認）。
+1. **書く**：エージェントはまず依頼の内容を確定し、それからこの曲のために 12 の単語を無作為に引いて、依頼と 12 語すべてを一つのまとまり（ひとつの場面や物語）に結びつけます。依頼が決めていないこと、つまり曲名、形式、音色は、このまとまりが決めます。次に計画（何がこの曲らしさか、山場はどこで何によって作るか、各セクションで何をするか）を書き、それからプロジェクトファイルを書きます。各音の音高と長さは譜面に、弾き方（ベロシティ、タイミング、離すタイミング）は別に記録します。長めの曲は、エージェントが書く短い Python スクリプトで生成するのが普通です。ボイシングやベースライン、ドラムのパターンが読みやすく、直しやすくなります。`studio.py start` がその最初の版を書きます。セクションとパートには名前が付き、各パートの楽器はインストール済みの音源から選ばれ、帳簿付けは小さなビルダーが受け持ちます（変わらない音符の ID、各音の弾き方、各音がその楽器のサンプルのある鍵に収まっているかの確認）。曲の途中のセクションで拍子を変えることもできます。また、多くのスタイルには作曲の語彙（`studio.py vocabulary`）があり、公開資料に記録された和音進行、終止、テクスチャ、リズムがまとめられています。エージェントはそこから選んだり、変化させたりできます。
 2. **譜面をチェックする**：`review` はまず譜面から数えた三つの表（セクションごとに鳴るパート、コードが変わる頻度、メロディーのリズム）を示し、譜面を計画と照らし合わせて、食い違うところを尋ねます。パート同士で鳴り続ける短二度・短九度を一覧にし、書かれたコードから外れた音には経過音や掛留音などの非和声音の名前を付けて、順次進行で解決しないものを尋ねます。独立した声部間の連続五度・八度と、低すぎる音域の狭い音程も挙げます。どの質問にも識別子があり、それで始まる書面の判断がその質問への答えになります。どれも偶然ではなく、意図した選択になります。
-3. **演奏する**：演奏モデルが、人が弾くときに生まれるずれを加えます。奏者ごとのタイミングと音量のゆるやかな揺れ、少し後ろに置いたベース、フレーズの山なりの抑揚、そして同時には押されず同時には離されない和音。サンプリングのメロディーはレガートでつなぐことも、ベンドさせることもできます。
+3. **演奏する**：演奏モデルが、人が弾くときに生まれるずれを加えます。奏者ごとのタイミングと音量のゆるやかな揺れ、少し後ろに置いたベース、フレーズの山なりの抑揚、そして同時には押されず同時には離されない和音。サンプリングのメロディーはレガートでつなぐことも、ベンドさせることもできます。新しい曲は、レンダリング時に既定の演奏でも弾かれます（どれも個別に切れます）。全パート共通のテンポの流れが、フレーズの終わり、各セクションの前、曲の終わりで少し遅くなり、持続音はふくらみ、ピアノは和声に合わせてペダルを踏んでメロディーを浮かび上がらせ、ギターの和音はストロークされ、ドラムのバックビートはわずかに後ろに置かれます。何を適用したかはレンダリングの結果に記録されます。
 4. **レンダリングする**：FluidSynth が、ライセンスの明確な SoundFont 音源で、サンプル音源のパートをそれぞれの楽器で鳴らします。エレクトロニックのパートは、内蔵のシンセサイザーとドラムマシン、または Surge XT シンセサイザーのプリセットで鳴らします。エレキギターとベースは弦ごとに弾き分けられ、パームミュートやデッドノートも書けます。ギター用 5 種類とベース用 1 種類のアンプ音色を通して鳴らせます。
-5. **ミックスとマスタリング**：各パートはドラム、ベース、リズム、アンサンブル、メロディーのバスと、自動生成した四種類のリバーブを通り、マスター処理で プロジェクトの目標ラウドネス（標準は −16 LUFS、配信向けなら −14 LUFS）、トゥルーピーク −1 dBTP 以下に仕上がります。新しいミックス規則では、メロディーは書いた音量の近くに保たれ、マスターはトゥルーピークリミッターで仕上がります。オーケストラ曲では、奏者のすぐそばからホールの客席まで、どれくらい近くで聴こえるかを指定できます。各パートには EQ、コンプレッサー、ノイズゲート、エフェクト（Surge XT のリバーブ、コーラス、フランジャー、フェイザー、ロータリースピーカー、ディストーション、ディレイ、テープ、グラニュラー、リングモジュレーター、周波数シフター、それに内蔵の Airwindows の 75 種のアルゴリズムなど）を個別にかけられ、Surge XT のエフェクトをかけた後のパートは、エフェクトに入る前の音量に戻ります。各パートの処理は、役割とスタイルに合わせて一度だけ決めます。各ツールの働きと、そのスタイルについて公開された資料が記録している使い方をまとめたカタログ（`studio.py effects`）から選びます。オーケストラやオルガンの曲は、コンプレッサーを通さずに強弱の幅をそのまま残せます。エレクトロニックな曲には、サイドチェインのダッキング、テンポに合わせたディレイ、フィルタースイープ、クラブ向けの大音量マスターを加えられます。パートをステレオの中で動かすこともでき、各パートを頭のまわりの方向に置いたヘッドホン用のバージョンも書き出せます。
+5. **ミックスとマスタリング**：各パートはドラム、ベース、リズム、アンサンブル、メロディーのバスと、自動生成した四種類のリバーブを通り、マスター処理で プロジェクトの目標ラウドネス（標準は −16 LUFS、配信向けなら −14 LUFS）、トゥルーピーク −1 dBTP 以下に仕上がります。新しいミックス規則では、メロディーは書いた音量の近くに保たれ、マスターはトゥルーピークリミッターで仕上がります。オーケストラ曲では、奏者のすぐそばからホールの客席まで、どれくらい近くで聴こえるかを指定できます。各パートには EQ、コンプレッサー、ノイズゲート、エフェクト（Surge XT のリバーブ、コーラス、フランジャー、フェイザー、ロータリースピーカー、ディストーション、ディレイ、テープ、グラニュラー、リングモジュレーター、周波数シフター、それに内蔵の Airwindows の 75 種のアルゴリズムなど）を個別にかけられ、Surge XT のエフェクトをかけた後のパートは、エフェクトに入る前の音量に戻ります。最初のラウンドの前に、エージェントはすべてのパートを確かめ、低音をどのパートが受け持つかを決めます。そのうえで各パートの処理を、役割とスタイルに合わせて一度だけ決めます。各ツールの働きと、そのスタイルについて公開された資料が記録している使い方をまとめたカタログ（`studio.py effects`）から選びます。オーケストラやオルガンの曲は、コンプレッサーを通さずに強弱の幅をそのまま残せます。エレクトロニックな曲には、サイドチェインのダッキング、テンポに合わせたディレイ、フィルタースイープ、クラブ向けの大音量マスターを加えられます。パートをステレオの中で動かすこともでき、各パートを頭のまわりの方向に置いたヘッドホン用のバージョンも書き出せます。
 6. **計測する**：`analyze` は、セクションごとの音量、スペクトル、ステレオ感、メロディーが伴奏よりどれだけ前に出ているかを測り、マスターの音のバランスを、市販の録音について公表された測定値や同じジャンルのリファレンスと比べます。数字は問題の場所を示すだけで、聴くことの代わりにはなりません。
 
-音を一つ変えれば、合成し直すのはそのパートだけです。音符もミックスも変わっていないパートは、DAW のフリーズしたトラックのように、キャッシュの処理済みステムをそのまま使います。レンダリングのたびに全パートからミックスし直すので、共有のリバーブとその残響、マスターも変更に追従します。修正は一回ごとに `round` を一つ実行します。譜面をチェックし、ドラフト（同じ音で、納品にだけ要るファイルを省いたもの）をレンダリングし、測定し、前の回と比べて、それぞれの短い要約を出します。`compare` は二つのレンダリングの違いを示します。どのパートを合成し直したか、どのステム、バス、リバーブのリターンが、どこでどれだけ変わったかです。
+音を一つ変えれば、そのパートを合成し直します。パートが依存するもの（自分の音符、演奏、ミックス、演奏されるテンポ、ダッキングで追う相手のパートなど）が何も変わっていなければ、DAW のフリーズしたトラックのように、キャッシュの処理済みステムをそのまま使います。既定の演奏を使う曲では、全パート共通のテンポの流れを動かす変更（メロディーの一音でも起こりえます）で、ほかのパートも合成し直します。レンダリングのたびに全パートからミックスし直すので、共有のリバーブとその残響、マスターも変更に追従します。修正は一回ごとに `round` を一つ実行します。譜面をチェックし、ドラフト（同じ音で、納品にだけ要るファイルを省いたもの）をレンダリングし、測定し、前の回と比べて、それぞれの短い要約を出します。`compare` は二つのレンダリングの違いを示します。どのパートを合成し直したか、どのステム、バス、リバーブのリターンが、どこでどれだけ変わったかです。
 
 ゲーム用のプロジェクトはループにできます。レンダリング時に残響の尾をループの頭へ折り返し、Godot や RPG Maker が読む形式でループ位置を WAV と Ogg に書き込み、各セクションの頭にはキューポイントを付けます。ループをいくつかのレイヤーに分けることもでき、すべてを重ねると元のミックスになるので、ゲームの盛り上がりに合わせて音を重ねていけます。
 
@@ -233,7 +238,7 @@ GPU もアカウントも音声モデルも要りません。ダウンロード�
 <details>
 <summary><b>どこまでできるか</b></summary>
 
-`selfcheck.py` には 236 項目のチェック（レンダリング用の設定がなければ 186 項目）があり、MIDI の往復変換やアーカイブの安全性から、実際のレンダリングまで含みます。たとえば、音を一つ直したときに合成し直すのはそのパートだけで、`compare` がその音から先の、影響の届いたファイルにだけ違いを見つけること、旧来の単一リバーブのミックスが以前のリリースをビット単位で再現すること、ラウドネス計測が BS.1770 の基準音を −3.01 LUFS と読むこと。CI では、Ubuntu（FluidSynth 2.3、FFmpeg 6.1）、macOS（FluidSynth 2.6、FFmpeg 9.0）、Windows（固定版の FluidSynth 2.6.3、FFmpeg 9.0.2 と Surge XT）で、レンダリングも含めた全チェックを実行しています。
+`selfcheck.py` には 262 項目のチェック（レンダリング用の設定がなければ 210 項目）があり、MIDI の往復変換やアーカイブの安全性から、実際のレンダリングまで含みます。たとえば、テスト用の曲で音を一つ直したときに合成し直すのはそのパートだけで、`compare` がその音から先の、影響の届いたファイルにだけ違いを見つけること、旧来の単一リバーブのミックスが以前のリリースをビット単位で再現すること、ラウドネス計測が BS.1770 の基準音を −3.01 LUFS と読むこと。CI では、Ubuntu（FluidSynth 2.3、FFmpeg 6.1）、macOS（FluidSynth 2.6、FFmpeg 9.0）、Windows（固定版の FluidSynth 2.6.3、FFmpeg 9.0.2 と Surge XT）で、レンダリングも含めた全チェックを実行しています。
 
 音楽として良いかどうかは別の話で、聴いてみるしかありません。上の曲が、このリポジトリで示せるいちばんの証拠です。
 
@@ -259,7 +264,7 @@ GPU もアカウントも音声モデルも要りません。ダウンロード�
 - SFZ 音源は一部だけを読みます。クロスフェードは切り替え点に置き換え、コントローラー、フィルター、エフェクトは使わなかったものとして一覧にします。
 - 音の質は無料の音源で決まります。YR ベースのベロシティレイヤーは一層だけ、ストリングスは立ち上がりが遅めで、マリンバ、シロフォン、ピッコロはサンプルがまばらです。サンプリングしたギターのベンドはサンプル全体の音程を変えるだけなので、本物の弦のような音色の変化はありません。
 - スチール弦のアコースティックギター、合唱、そして二胡とダン・チャン以外の東アジアの楽器の音源はまだありません。こうしたパートは、サンプルの少ない MS Basic の General MIDI 音色になります。
-- Surge XT はオシレーターをランダムな位相で鳴らし始めるため、Surge のパートは合成するたびにわずかに違うテイクになります。レンダーキャッシュは、パートを変えるまで一つのテイクを保持します。テンポ同期のディレイと LFO はパートごとに一つのテンポ、つまりそのパートの大半の音が始まる楽譜上のテンポに合わせます。弱起やリタルダンドでは決まらず、途中のテンポ変化にも追従しません。それ以外は毎回同じ結果になります。
+- Surge XT はオシレーターをランダムな位相で鳴らし始めるため、Surge のパートは合成するたびにわずかに違うテイクになります。レンダーキャッシュは、合成の入力が変わるまで一つのテイクを保持します。テンポ同期のディレイと LFO はパートごとに一つのテンポ、つまりそのパートの大半の音が始まる楽譜上のテンポに合わせます。弱起やリタルダンドでは決まらず、途中のテンポ変化にも追従しません。それ以外は毎回同じ結果になります。
 - エージェントには音が聞こえません。`review` と `analyze` は問題の場所を見つけるだけで、結果は人が聴く必要があります。スキルは、聴いたとは決して言わないようエージェントに求めています。
 - シンセやエフェクトのパートが多い長い曲はメモリを使います。同時にレンダリングするパートごとに最大約 2 GB で、空きメモリが少ないときは同時に処理するパートを自動で減らします（`--jobs` で指定もできます）。
 - Linux と macOS ではシステムの FluidSynth と FFmpeg を使うため、固定バージョンの Windows 版とはサンプル単位でわずかに違う場合があります。

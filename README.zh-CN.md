@@ -31,22 +31,27 @@ https://github.com/user-attachments/assets/ec1994cd-6e44-4262-9354-a1186ff3304b
 
 ## 试听
 
-六首曲子，六个模型各一首，都用 xhigh effort。每首都是一次完成，只给了一条消息：[六首共用的开头](examples/prompt.md)，加上几句需求。曲名、曲式和音色都由 agent 自己决定，每个音都是它写的，审查和修改也由它自己完成。制作期间没有人回复它，它写的音符也没有人修改过。每首的页面都列出它抽到的十二个词，以及 agent 用这些词连成的场景。
+九首曲子，都由 Claude Opus 5.5 以 xhigh effort 做成。每首都是一次完成，只给了一条消息：[九首共用的开头](examples/prompt.md)，加上几句需求。曲名、曲式和音色都由 agent 自己决定，每个音都是它写的，审查和修改也由它自己完成。制作期间没有人回复它，它写的音符也没有人修改过。每个题目只做一次，九首全部都在这里。每首的页面都列出它抽到的十二个词，以及 agent 用这些词连成的场景。
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-5/the-lamp-on-the-wire.mp3"><img src="docs/images/the-lamp-on-the-wire.jpg" alt="《The Lamp on the Wire》的钢琴卷帘的一个瞬间"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-5/the-lamp-on-the-wire.mp3">《The Lamp on the Wire》</a></b><br>动画电影的高潮配乐，完整管弦乐团，4:43<br><sub>Claude Fable 5.2 · <a href="examples/the-lamp-on-the-wire">制作过程</a></sub></td>
-<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-5/battle-reel-of-the-stork-rider.mp3"><img src="docs/images/battle-reel-of-the-stork-rider.jpg" alt="《Battle Reel of the Stork-Rider》的钢琴卷帘的一个瞬间"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-5/battle-reel-of-the-stork-rider.mp3">《Battle Reel of the Stork-Rider》</a></b><br>奇幻故事的战斗曲，民谣乐队演奏，2:58<br><sub>Claude Opus 5.5 · <a href="examples/battle-reel-of-the-stork-rider">制作过程</a></sub></td>
-<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-5/fughetta-of-the-paper-paddock.mp3"><img src="docs/images/fughetta-of-the-paper-paddock.jpg" alt="《Fughetta of the Paper Paddock》的钢琴卷帘的一个瞬间"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-5/fughetta-of-the-paper-paddock.mp3">《Fughetta of the Paper Paddock》</a></b><br>巴洛克小赋格，大键琴与弦乐，2:28<br><sub>Claude Sonnet 5.5 · <a href="examples/fughetta-of-the-paper-paddock">制作过程</a></sub></td>
+<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/noon-comes-down-the-canyon.mp3"><img src="docs/images/noon-comes-down-the-canyon.jpg" alt="《Noon Comes Down the Canyon》的钢琴卷帘的一个瞬间"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/noon-comes-down-the-canyon.mp3">《Noon Comes Down the Canyon》</a></b><br>独立摇滚与民谣流行的乐队器乐，2:36<br><sub><a href="examples/noon-comes-down-the-canyon">制作过程</a></sub></td>
+<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/raft-of-lace.mp3"><img src="docs/images/raft-of-lace.jpg" alt="《Raft of Lace》的钢琴卷帘的一个瞬间"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/raft-of-lace.mp3">《Raft of Lace》</a></b><br>华丽的钢琴独奏，动漫主题曲风，3:14<br><sub><a href="examples/raft-of-lace">制作过程</a></sub></td>
+<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/neon-cloverleaf.mp3"><img src="docs/images/neon-cloverleaf.jpg" alt="《Neon Cloverleaf》的钢琴卷帘的一个瞬间"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/neon-cloverleaf.mp3">《Neon Cloverleaf》</a></b><br>合成器浪潮，入夜的公路，2:37<br><sub><a href="examples/neon-cloverleaf">制作过程</a></sub></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-5/fjord-stopwatch.mp3"><img src="docs/images/fjord-stopwatch.jpg" alt="《Fjord Stopwatch》的钢琴卷帘的一个瞬间"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-5/fjord-stopwatch.mp3">《Fjord Stopwatch》</a></b><br>深夜阅读的 lo-fi，可循环，2:32<br><sub>Claude Haiku 5.5 · <a href="examples/fjord-stopwatch">制作过程</a></sub></td>
-<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-5/the-cork-boat-keeps-our-evening.mp3"><img src="docs/images/the-cork-boat-keeps-our-evening.jpg" alt="《The Cork Boat Keeps Our Evening》的钢琴卷帘的一个瞬间"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-5/the-cork-boat-keeps-our-evening.mp3">《The Cork Boat Keeps Our Evening》</a></b><br>没有歌手的抒情慢歌，3:33<br><sub>GPT-6 Astra · <a href="examples/the-cork-boat-keeps-our-evening">制作过程</a></sub></td>
-<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-5/noon-raccoon-rooftop-run.mp3"><img src="docs/images/noon-raccoon-rooftop-run.jpg" alt="《Noon Raccoon Rooftop Run》的钢琴卷帘的一个瞬间"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-5/noon-raccoon-rooftop-run.mp3">《Noon Raccoon Rooftop Run》</a></b><br>平台游戏第一关的 8-bit，可循环，1:31<br><sub>GPT-6 Luna · <a href="examples/noon-raccoon-rooftop-run">制作过程</a></sub></td>
+<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/heron-hour.mp3"><img src="docs/images/heron-hour.jpg" alt="《Heron Hour》的钢琴卷帘的一个瞬间"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/heron-hour.mp3">《Heron Hour》</a></b><br>读书用的 lo-fi 节拍，可循环，2:05<br><sub><a href="examples/heron-hour">制作过程</a></sub></td>
+<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/below-the-bungalow.mp3"><img src="docs/images/below-the-bungalow.jpg" alt="《Below the Bungalow》的钢琴卷帘的一个瞬间"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/below-the-bungalow.mp3">《Below the Bungalow》</a></b><br>旋律浩室（melodic house），3:12<br><sub><a href="examples/below-the-bungalow">制作过程</a></sub></td>
+<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/a-braid-of-three-roads.mp3"><img src="docs/images/a-braid-of-three-roads.jpg" alt="《A Braid of Three Roads》的钢琴卷帘的一个瞬间"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/a-braid-of-three-roads.mp3">《A Braid of Three Roads》</a></b><br>奇幻冒险主题，凯尔特色彩，2:41<br><sub><a href="examples/a-braid-of-three-roads">制作过程</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/the-haystack-beacons.mp3"><img src="docs/images/the-haystack-beacons.jpg" alt="《The Haystack Beacons》的钢琴卷帘的一个瞬间"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/the-haystack-beacons.mp3">《The Haystack Beacons》</a></b><br>史诗预告片，完整管弦乐团，2:30<br><sub><a href="examples/the-haystack-beacons">制作过程</a></sub></td>
+<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/the-florist-rows-home.mp3"><img src="docs/images/the-florist-rows-home.jpg" alt="《The Florist Rows Home》的钢琴卷帘的一个瞬间"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/the-florist-rows-home.mp3">《The Florist Rows Home》</a></b><br>轻松的摇摆，爵士四重奏，2:34<br><sub><a href="examples/the-florist-rows-home">制作过程</a></sub></td>
+<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/halftime-at-dusk.mp3"><img src="docs/images/halftime-at-dusk.jpg" alt="《Halftime at Dusk》的钢琴卷帘的一个瞬间"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/halftime-at-dusk.mp3">《Halftime at Dusk》</a></b><br>温柔的钢琴独奏，2:33<br><sub><a href="examples/halftime-at-dusk">制作过程</a></sub></td>
 </tr>
 </table>
 
-乐曲和录音都是 CC0；录音是 MP3 文件，放在 release [examples-5](https://github.com/owoevan-dev/music-skill/releases/tag/examples-5)。[原版与修改版对照](examples/before-after) 把一首小曲改掉一个音，再用 `compare` 列出渲染里随之改变的所有地方：那个声部、它的总线、混响尾巴和母带。
+乐曲和录音都是 CC0；录音是 MP3 文件，放在 release [examples-6](https://github.com/owoevan-dev/music-skill/releases/tag/examples-6)。0.7.0 的六首示范（六个模型各一首）在 release [examples-5](https://github.com/owoevan-dev/music-skill/releases/tag/examples-5)。[原版与修改版对照](examples/before-after) 把一首小曲改掉一个音，再用 `compare` 列出渲染里随之改变的所有地方：那个声部、它的总线、混响尾巴和母带。
 
 ## 快速开始
 
@@ -63,7 +68,7 @@ https://github.com/user-attachments/assets/ec1994cd-6e44-4262-9354-a1186ff3304b
 
    > 给我的 RPG 写一首一分钟、可以循环的城镇主题：竖笛、竖琴和轻柔的弦乐。
 
-你会得到 MP3 和 WAV、MIDI、每个声部的分轨、加起来就是完整混音的总线与混响返回，以及项目文件。在一台 24 线程的笔记本电脑上，上面的示例从零开始渲染，每首用了 25 秒（小赋格和 8-bit 曲）到 156 秒（57 个声部的电影配乐）。
+你会得到 MP3 和 WAV、MIDI、每个声部的分轨、加起来就是完整混音的总线与混响返回，以及项目文件。
 
 > **在做游戏吗？** [sfx-skill](https://github.com/owoevan-dev/sfx-skill) 用同样的方式设计音效：每个声音都是可编辑的图层，不用音频生成模型，可导出到 Godot、Unity、Unreal、Roblox 和网页。
 
@@ -71,7 +76,7 @@ https://github.com/user-attachments/assets/ec1994cd-6e44-4262-9354-a1186ff3304b
 
 | | 文本生成音乐的模型 | music-skill |
 |---|---|---|
-| 改一个音 | 重新生成整首或其中一段 | 直接改那个音，只重新演奏那个声部 |
+| 改一个音 | 重新生成整首或其中一段 | 直接改那个音，不受影响的声部直接用缓存 |
 | 你得到什么 | 一个音频文件 | 音频、MIDI、每个声部的分轨和项目文件 |
 | 声音从哪里来 | 模型内部 | 录下的真实乐器和合成器，每一个都标明许可 |
 | 配合场景或关卡 | 大致吻合 | 精确到小节：循环点、命中点、准确的时长 |
@@ -91,14 +96,14 @@ https://github.com/user-attachments/assets/ec1994cd-6e44-4262-9354-a1186ff3304b
 <details>
 <summary><b>六个步骤的细节</b></summary>
 
-1. **写谱**：agent 先确定需求要的是什么，再为这首曲子随机抽出十二个词，把需求和这十二个词连成一个整体（一个场景或一段故事），由它决定需求没说到的部分：曲名、曲式、音色。接着写下计划（这首曲子靠什么辨认、高潮在哪里、用什么手段、每个段落要做到什么），再写出项目文件。每个音的音高和时值记在乐谱里；怎么演奏（力度、时间点、松开的时机）另外记录。较长的曲子通常由 agent 写一个简短的 Python 脚本来生成，让和声配置、贝斯线和鼓的乐句都清晰、好改。`studio.py start` 会写出脚本的第一版：段落和声部都已命名，每个声部的乐器从已安装的音色库里找好，再加上一个负责记账的小工具（稳定的音符编号、每个音怎么演奏，并逐一检查每个音都落在该乐器有采样的键上）。
+1. **写谱**：agent 先确定需求要的是什么，再为这首曲子随机抽出十二个词，把需求和这十二个词连成一个整体（一个场景或一段故事），由它决定需求没说到的部分：曲名、曲式、音色。接着写下计划（这首曲子靠什么辨认、高潮在哪里、用什么手段、每个段落要做到什么），再写出项目文件。每个音的音高和时值记在乐谱里；怎么演奏（力度、时间点、松开的时机）另外记录。较长的曲子通常由 agent 写一个简短的 Python 脚本来生成，让和声配置、贝斯线和鼓的乐句都清晰、好改。`studio.py start` 会写出脚本的第一版：段落和声部都已命名，每个声部的乐器从已安装的音色库里找好，再加上一个负责记账的小工具（稳定的音符编号、每个音怎么演奏，并逐一检查每个音都落在该乐器有采样的键上）。乐谱可以在不同段落换拍号；大多数风格还有一份作曲词汇（`studio.py vocabulary`），列出公开资料记载的和弦进行、终止式、织体和节奏，供 agent 选用或变化。
 2. **检查乐谱**：`review` 一开头先列出三张从乐谱算出的表（每个段落有哪些声部发声、和弦多久换一次、旋律的节奏），再拿乐谱对照计划，问出两者不符的地方。它会列出声部之间持续的小二度和小九度；为和弦外的每个音标出经过音、挂留音等非和弦音的类型，并询问没有级进解决的音；还会列出独立声部之间的平行五度、八度，以及音区过低的密集音程。每个问题都有标识符，以它开头的书面决定就是对那个问题的回答，让每一处都是有意的选择，而不是意外。
-3. **演奏**：演奏模型加入真人演奏会有的偏差：每位乐手在时间和音量上缓慢的起伏、略微靠后的贝斯、乐句的起伏弧线，以及和弦中各音不会同时按下、也不会同时松开。采样的主旋律可以连奏，也可以推弦。
+3. **演奏**：演奏模型加入真人演奏会有的偏差：每位乐手在时间和音量上缓慢的起伏、略微靠后的贝斯、乐句的起伏弧线，以及和弦中各音不会同时按下、也不会同时松开。采样的主旋律可以连奏，也可以推弦。新曲子渲染时还会套用默认的演奏，每一项都可以关闭：全曲共用的速度线，在乐句尾、段落前和结尾稍微放慢；持续音的渐强；依和声踩踏板、突出旋律的钢琴；吉他和弦的扫弦；以及稍微延后的鼓反拍。渲染结果会记录套用了哪些。
 4. **渲染**：FluidSynth 用有许可的 SoundFont 音色库，让每个采样声部用各自的乐器演奏；电子声部则由内置的合成器和鼓机，或 Surge XT 合成器的音色演奏。电吉他和电贝斯可以按弦演奏，能写闷音和死音，并通过五种吉他音箱音色和一种贝斯音箱音色发声。
-5. **混音与母带**：各声部经过鼓、贝斯、节奏、合奏和主旋律总线，以及四种自动生成的混响，最后由母带处理做到 项目的目标响度（默认 −16 LUFS，流媒体常用 −14 LUFS），真峰值不超过 −1 dBTP。采用新版混音规则时，主旋律会保持在你写的音量附近，母带以真峰值限制器收尾；管弦乐曲还能指定听起来离乐手多近，从乐手身边到音乐厅的座位。每个声部都可以单独加上 EQ、压缩器、噪声门和效果（Surge XT 的混响、合唱、镶边、移相、旋转扬声器、失真、延迟、磁带、颗粒、环形调制、移频，以及其中内置的 75 种 Airwindows 算法等），经过 Surge XT 的效果之后，声部会回到进入效果前的音量。每个声部的处理按它的角色和风格只决定一次，从一份目录（`studio.py effects`）里挑选：目录写明每个工具的作用，以及该风格的公开资料记载的用法。管弦乐和管风琴可以跳过压缩器，保留完整的强弱对比；电子音乐可以加上侧链闪避、跟随速度的延迟、滤波扫频，以及俱乐部级别的响亮母带。声部可以在立体声场里移动，混音还可以另出一个耳机版本，把每个声部放在头部周围的某个方向。
+5. **混音与母带**：各声部经过鼓、贝斯、节奏、合奏和主旋律总线，以及四种自动生成的混响，最后由母带处理做到 项目的目标响度（默认 −16 LUFS，流媒体常用 −14 LUFS），真峰值不超过 −1 dBTP。采用新版混音规则时，主旋律会保持在你写的音量附近，母带以真峰值限制器收尾；管弦乐曲还能指定听起来离乐手多近，从乐手身边到音乐厅的座位。每个声部都可以单独加上 EQ、压缩器、噪声门和效果（Surge XT 的混响、合唱、镶边、移相、旋转扬声器、失真、延迟、磁带、颗粒、环形调制、移频，以及其中内置的 75 种 Airwindows 算法等），经过 Surge XT 的效果之后，声部会回到进入效果前的音量。第一轮前，agent 会检查每个声部、先确定由哪些声部负责低频，再按每个声部的角色和风格，从一份目录（`studio.py effects`）里一次决定它的处理：目录写明每个工具的作用，以及该风格的公开资料记载的用法。管弦乐和管风琴可以跳过压缩器，保留完整的强弱对比；电子音乐可以加上侧链闪避、跟随速度的延迟、滤波扫频，以及俱乐部级别的响亮母带。声部可以在立体声场里移动，混音还可以另出一个耳机版本，把每个声部放在头部周围的某个方向。
 6. **测量**：`analyze` 会测出每个段落的响度、频谱和立体声、主旋律比伴奏响多少，并把母带的音色平衡与已发表的商业录音测量，或同曲风的参考进行比较。这些数字能指出问题所在，但不能代替实际聆听。
 
-只改一个音，就只会重新合成那一个声部；音符和混音都没变的声部，会像 DAW 里冻结的音轨一样，直接使用缓存中处理好的分轨。每次渲染都会用所有声部重新混音，所以共用混响、混响尾巴和母带都会随之改变。每一轮修改用一次 `round`：检查乐谱、渲染草稿（声音相同，只省去交付才需要的文件）、测量，再与上一轮比较，每一步都给出简短摘要。`compare` 会列出两次渲染之间的差异：哪些声部重新合成，以及哪些分轨、总线和混响返回有变化、变在哪里、差多少。
+改一个音，那个声部会重新合成。一个声部所依赖的一切（包括自己的音符、演奏和混音、实际播放的速度，以及侧链压低所跟随的声部）都没变时，会像 DAW 里冻结的音轨一样，直接使用缓存中处理好的分轨。套用默认演奏的曲子，如果改动移动了全曲共用的速度线（旋律的一个音就可能），其他声部也会重新合成。每次渲染都会用所有声部重新混音，所以共用混响、混响尾巴和母带都会随之改变。每一轮修改用一次 `round`：检查乐谱、渲染草稿（声音相同，只省去交付才需要的文件）、测量，再与上一轮比较，每一步都给出简短摘要。`compare` 会列出两次渲染之间的差异：哪些声部重新合成，以及哪些分轨、总线和混响返回有变化、变在哪里、差多少。
 
 游戏用的项目可以设置循环：渲染时会把混响尾巴折回循环开头，并按 Godot 和 RPG Maker 读取的格式，把循环点写进 WAV 和 Ogg 文件，每个段落也标上提示点。循环还能拆成几层，各层相加就是完整混音，让音乐随着游戏紧张程度逐层加厚。
 
@@ -233,7 +238,7 @@ python skills/music-production/scripts/fetch_soundbanks.py --config <folder>/loc
 <details>
 <summary><b>效果如何</b></summary>
 
-`selfcheck.py` 共有 236 项检查（没有渲染配置时为 186 项），从 MIDI 往返转换、压缩包安全到实际渲染都包含在内。例如：只改一个音时只会重新合成一个声部，而 `compare` 只在受影响的文件里、从那个音开始找到差异；旧的单一混响混音能逐位重现之前的版本；响度测量对 BS.1770 的标准测试音读出 −3.01 LUFS。CI 会跑完所有检查（包括渲染），环境是 Ubuntu（FluidSynth 2.3、FFmpeg 6.1）、macOS（FluidSynth 2.6、FFmpeg 9.0）和 Windows（固定版本的 FluidSynth 2.6.3、FFmpeg 9.0.2，加上 Surge XT）。
+`selfcheck.py` 共有 262 项检查（没有渲染配置时为 210 项），从 MIDI 往返转换、压缩包安全到实际渲染都包含在内。例如：测试曲只改一个音时，只有一个声部重新合成，而 `compare` 只在受影响的文件里、从那个音开始找到差异；旧的单一混响混音能逐位重现之前的版本；响度测量对 BS.1770 的标准测试音读出 −3.01 LUFS。CI 会跑完所有检查（包括渲染），环境是 Ubuntu（FluidSynth 2.3、FFmpeg 6.1）、macOS（FluidSynth 2.6、FFmpeg 9.0）和 Windows（固定版本的 FluidSynth 2.6.3、FFmpeg 9.0.2，加上 Surge XT）。
 
 音乐好不好听是另一回事，只有实际聆听才知道。上面这些曲子是这个仓库最好的证据。
 
@@ -259,7 +264,7 @@ python skills/music-production/scripts/fetch_soundbanks.py --config <folder>/loc
 - SFZ 乐器只读取其中一部分：交叉淡化会改成切点，控制器、滤波器和效果则会列为未使用。
 - 音色的上限取决于免费音色库：YR 贝斯只有一层力度，弦乐起音偏慢，马林巴、木琴和短笛的采样稀疏，采样吉他的推弦是把整段采样变调，不会有真实琴弦的音色变化。
 - 目前还没有钢弦木吉他、合唱，以及二胡和越南筝以外的东亚乐器音色库；这些声部只能用 MS Basic 采样稀疏的 General MIDI 音色。
-- Surge XT 的振荡器每次都从随机相位开始，所以同一个 Surge 声部每次合成都会有细微差异；渲染缓存会保留一次的结果，直到这个声部改动为止。它的节拍同步延迟和 LFO 每个声部只用一个速度：该声部大多数音符起始时的乐谱速度，所以弱起拍或渐慢不会决定它，曲中变速也不会跟着改。其他部分每次渲染都完全相同。
+- Surge XT 的振荡器每次都从随机相位开始，所以同一个 Surge 声部每次合成都会有细微差异；渲染缓存会保留一次的结果，直到它的合成输入有改动为止。它的节拍同步延迟和 LFO 每个声部只用一个速度：该声部大多数音符起始时的乐谱速度，所以弱起拍或渐慢不会决定它，曲中变速也不会跟着改。其他部分每次渲染都完全相同。
 - agent 听不到声音。`review` 和 `analyze` 只能找出问题，结果必须由人来听；skill 也要求 agent 不得声称自己听过。
 - 长曲里如果有很多合成器或效果处理的声部，会占用不少内存，同时渲染的每个声部最多约 2 GB；可用内存不足时，渲染程序会自动减少同时处理的声部数，也可以用 `--jobs` 指定。
 - Linux 和 macOS 使用系统的 FluidSynth 和 FFmpeg，渲染出的采样可能与 Windows 的锁定版本略有差异。

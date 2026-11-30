@@ -31,22 +31,27 @@ https://github.com/user-attachments/assets/ec1994cd-6e44-4262-9354-a1186ff3304b
 
 ## 들어 보기
 
-여섯 모델이 한 곡씩, 모두 xhigh effort로 만든 여섯 곡입니다. 각 곡은 메시지 한 통으로 한 번에 만들었습니다. [여섯 곡 공통의 첫머리](examples/prompt.md)에 몇 문장의 요청을 붙인 것입니다. 곡 제목, 형식, 음색은 에이전트가 스스로 정했고, 모든 음을 직접 썼으며, 검토와 수정도 스스로 했습니다. 작업 중에 아무도 답하지 않았고, 에이전트가 쓴 음표는 아무도 고치지 않았습니다. 각 곡의 페이지에는 뽑은 단어 열두 개와 에이전트가 그것으로 엮은 장면이 실려 있습니다.
+Claude Opus 5.5가 xhigh effort로 만든 아홉 곡입니다. 각 곡은 메시지 한 통으로 한 번에 만들었습니다. [아홉 곡 공통의 첫머리](examples/prompt.md)에 몇 문장의 요청을 붙인 것입니다. 곡 제목, 형식, 음색은 에이전트가 스스로 정했고, 모든 음을 직접 썼으며, 검토와 수정도 스스로 했습니다. 작업 중에 아무도 답하지 않았고, 에이전트가 쓴 음표는 아무도 고치지 않았습니다. 요청마다 한 번씩만 만들었고, 아홉 곡 모두 여기에 있습니다. 각 곡의 페이지에는 뽑은 단어 열두 개와 에이전트가 그것으로 엮은 장면이 실려 있습니다.
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-5/the-lamp-on-the-wire.mp3"><img src="docs/images/the-lamp-on-the-wire.jpg" alt="《The Lamp on the Wire》의 피아노 롤 한 장면"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-5/the-lamp-on-the-wire.mp3">《The Lamp on the Wire》</a></b><br>애니메이션 영화의 클라이맥스, 풀 오케스트라, 4:43<br><sub>Claude Fable 5.2 · <a href="examples/the-lamp-on-the-wire">만든 과정</a></sub></td>
-<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-5/battle-reel-of-the-stork-rider.mp3"><img src="docs/images/battle-reel-of-the-stork-rider.jpg" alt="《Battle Reel of the Stork-Rider》의 피아노 롤 한 장면"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-5/battle-reel-of-the-stork-rider.mp3">《Battle Reel of the Stork-Rider》</a></b><br>판타지 이야기의 전투 음악, 포크 밴드, 2:58<br><sub>Claude Opus 5.5 · <a href="examples/battle-reel-of-the-stork-rider">만든 과정</a></sub></td>
-<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-5/fughetta-of-the-paper-paddock.mp3"><img src="docs/images/fughetta-of-the-paper-paddock.jpg" alt="《Fughetta of the Paper Paddock》의 피아노 롤 한 장면"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-5/fughetta-of-the-paper-paddock.mp3">《Fughetta of the Paper Paddock》</a></b><br>하프시코드와 현악을 위한 바로크풍 푸게타, 2:28<br><sub>Claude Sonnet 5.5 · <a href="examples/fughetta-of-the-paper-paddock">만든 과정</a></sub></td>
+<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/noon-comes-down-the-canyon.mp3"><img src="docs/images/noon-comes-down-the-canyon.jpg" alt="《Noon Comes Down the Canyon》의 피아노 롤 한 장면"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/noon-comes-down-the-canyon.mp3">《Noon Comes Down the Canyon》</a></b><br>인디 록·포크 팝 밴드 연주곡, 2:36<br><sub><a href="examples/noon-comes-down-the-canyon">만든 과정</a></sub></td>
+<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/raft-of-lace.mp3"><img src="docs/images/raft-of-lace.jpg" alt="《Raft of Lace》의 피아노 롤 한 장면"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/raft-of-lace.mp3">《Raft of Lace》</a></b><br>애니메이션 주제가풍의 화려한 피아노 솔로, 3:14<br><sub><a href="examples/raft-of-lace">만든 과정</a></sub></td>
+<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/neon-cloverleaf.mp3"><img src="docs/images/neon-cloverleaf.jpg" alt="《Neon Cloverleaf》의 피아노 롤 한 장면"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/neon-cloverleaf.mp3">《Neon Cloverleaf》</a></b><br>신스웨이브, 저녁 드라이브, 2:37<br><sub><a href="examples/neon-cloverleaf">만든 과정</a></sub></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-5/fjord-stopwatch.mp3"><img src="docs/images/fjord-stopwatch.jpg" alt="《Fjord Stopwatch》의 피아노 롤 한 장면"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-5/fjord-stopwatch.mp3">《Fjord Stopwatch》</a></b><br>늦은 밤 독서를 위한 로파이, 루프, 2:32<br><sub>Claude Haiku 5.5 · <a href="examples/fjord-stopwatch">만든 과정</a></sub></td>
-<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-5/the-cork-boat-keeps-our-evening.mp3"><img src="docs/images/the-cork-boat-keeps-our-evening.jpg" alt="《The Cork Boat Keeps Our Evening》의 피아노 롤 한 장면"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-5/the-cork-boat-keeps-our-evening.mp3">《The Cork Boat Keeps Our Evening》</a></b><br>노래 없는 느린 발라드, 3:33<br><sub>GPT-6 Astra · <a href="examples/the-cork-boat-keeps-our-evening">만든 과정</a></sub></td>
-<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-5/noon-raccoon-rooftop-run.mp3"><img src="docs/images/noon-raccoon-rooftop-run.jpg" alt="《Noon Raccoon Rooftop Run》의 피아노 롤 한 장면"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-5/noon-raccoon-rooftop-run.mp3">《Noon Raccoon Rooftop Run》</a></b><br>플랫폼 게임 1스테이지의 8비트, 루프, 1:31<br><sub>GPT-6 Luna · <a href="examples/noon-raccoon-rooftop-run">만든 과정</a></sub></td>
+<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/heron-hour.mp3"><img src="docs/images/heron-hour.jpg" alt="《Heron Hour》의 피아노 롤 한 장면"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/heron-hour.mp3">《Heron Hour》</a></b><br>공부용 로파이 비트, 루프, 2:05<br><sub><a href="examples/heron-hour">만든 과정</a></sub></td>
+<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/below-the-bungalow.mp3"><img src="docs/images/below-the-bungalow.jpg" alt="《Below the Bungalow》의 피아노 롤 한 장면"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/below-the-bungalow.mp3">《Below the Bungalow》</a></b><br>멜로딕 하우스, 3:12<br><sub><a href="examples/below-the-bungalow">만든 과정</a></sub></td>
+<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/a-braid-of-three-roads.mp3"><img src="docs/images/a-braid-of-three-roads.jpg" alt="《A Braid of Three Roads》의 피아노 롤 한 장면"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/a-braid-of-three-roads.mp3">《A Braid of Three Roads》</a></b><br>켈트풍 판타지 모험 테마, 2:41<br><sub><a href="examples/a-braid-of-three-roads">만든 과정</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/the-haystack-beacons.mp3"><img src="docs/images/the-haystack-beacons.jpg" alt="《The Haystack Beacons》의 피아노 롤 한 장면"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/the-haystack-beacons.mp3">《The Haystack Beacons》</a></b><br>풀 오케스트라의 웅장한 트레일러, 2:30<br><sub><a href="examples/the-haystack-beacons">만든 과정</a></sub></td>
+<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/the-florist-rows-home.mp3"><img src="docs/images/the-florist-rows-home.jpg" alt="《The Florist Rows Home》의 피아노 롤 한 장면"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/the-florist-rows-home.mp3">《The Florist Rows Home》</a></b><br>재즈 4중주의 느긋한 스윙, 2:34<br><sub><a href="examples/the-florist-rows-home">만든 과정</a></sub></td>
+<td width="33%" valign="top"><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/halftime-at-dusk.mp3"><img src="docs/images/halftime-at-dusk.jpg" alt="《Halftime at Dusk》의 피아노 롤 한 장면"></a><br><b><a href="https://github.com/owoevan-dev/music-skill/releases/download/examples-6/halftime-at-dusk.mp3">《Halftime at Dusk》</a></b><br>부드러운 피아노 솔로, 2:33<br><sub><a href="examples/halftime-at-dusk">만든 과정</a></sub></td>
 </tr>
 </table>
 
-곡과 녹음은 CC0입니다. 녹음은 MP3 파일이며 릴리스 [examples-5](https://github.com/owoevan-dev/music-skill/releases/tag/examples-5)에 있습니다. [Before and after](examples/before-after)는 짧은 곡의 음 하나를 바꾸고, 렌더링에서 함께 바뀐 모든 것을 `compare`로 보여 줍니다. 그 파트, 그 버스, 리버브 꼬리, 마스터입니다.
+곡과 녹음은 CC0입니다. 녹음은 MP3 파일이며 릴리스 [examples-6](https://github.com/owoevan-dev/music-skill/releases/tag/examples-6)에 있습니다. 0.7.0의 예시 여섯 곡(모델마다 한 곡)은 릴리스 [examples-5](https://github.com/owoevan-dev/music-skill/releases/tag/examples-5)에 있습니다. [Before and after](examples/before-after)는 짧은 곡의 음 하나를 바꾸고, 렌더링에서 함께 바뀐 모든 것을 `compare`로 보여 줍니다. 그 파트, 그 버스, 리버브 꼬리, 마스터입니다.
 
 ## 빠른 시작
 
@@ -63,7 +68,7 @@ https://github.com/user-attachments/assets/ec1994cd-6e44-4262-9354-a1186ff3304b
 
    > 내 RPG에 쓸 1분짜리 반복되는 마을 테마를 써 줘. 리코더, 하프, 부드러운 현악으로.
 
-MP3와 WAV, MIDI, 파트별 스템, 더하면 믹스가 되는 버스와 리버브 리턴, 프로젝트 파일을 받습니다. 24스레드 노트북에서 위의 예제 곡들을 처음부터 렌더링하는 데 한 곡에 25초(푸게타와 칩튠)에서 156초(57개 파트의 영화 음악)가 걸렸습니다.
+MP3와 WAV, MIDI, 파트별 스템, 더하면 믹스가 되는 버스와 리버브 리턴, 프로젝트 파일을 받습니다.
 
 > **게임을 만들고 있나요?** [sfx-skill](https://github.com/owoevan-dev/sfx-skill)은 같은 방식으로 효과음을 디자인합니다. 모든 소리는 편집할 수 있는 레이어로 이루어지고, 오디오 생성 모델을 쓰지 않으며, Godot, Unity, Unreal, Roblox, 웹용으로 내보낼 수 있습니다.
 
@@ -71,7 +76,7 @@ MP3와 WAV, MIDI, 파트별 스템, 더하면 믹스가 되는 버스와 리버�
 
 | | 텍스트로 음악을 만드는 모델 | music-skill |
 |---|---|---|
-| 음 하나 바꾸기 | 곡 전체나 일부를 다시 생성 | 그 음을 고치고, 그 파트만 다시 연주 |
+| 음 하나 바꾸기 | 곡 전체나 일부를 다시 생성 | 그 음을 고치고, 영향 없는 파트는 캐시를 사용 |
 | 받는 것 | 오디오 파일 | 오디오, MIDI, 파트별 스템, 프로젝트 |
 | 소리의 출처 | 모델 내부 | 녹음된 실제 악기와 신시사이저, 각각 라이선스 명시 |
 | 장면이나 스테이지에 맞추기 | 대략 | 마디 단위: 루프 지점, 히트 포인트, 정확한 길이 |
@@ -91,14 +96,14 @@ Claude 같은 에이전트가 이미 영상을 편집하거나 게임을 만들�
 <details>
 <summary><b>여섯 단계 자세히</b></summary>
 
-1. **쓰기**: 에이전트는 먼저 요청이 무엇을 바라는지 확정한 뒤, 이 곡을 위해 단어 열두 개를 무작위로 뽑고 요청과 열두 단어를 모두 하나의 전체(하나의 장면이나 이야기)로 엮습니다. 요청이 정하지 않은 것, 곧 곡 제목과 형식과 음색은 이 전체가 정합니다. 이어서 계획(무엇이 이 곡을 알아보게 하는지, 절정은 어디에 무엇으로 두는지, 각 섹션에서 무엇을 하는지)을 쓰고, 그다음 프로젝트 파일을 씁니다. 각 음의 음높이와 길이는 악보에, 연주 방식(벨로시티, 타이밍, 떼는 시점)은 따로 기록합니다. 긴 곡은 보통 에이전트가 짧은 Python 스크립트를 써서 만들기 때문에, 보이싱과 베이스 라인, 드럼 패턴을 읽기도 고치기도 쉽습니다. `studio.py start`가 그 첫 버전을 씁니다. 섹션과 파트에 이름이 붙고, 파트마다 악기를 설치된 음원에서 찾아 두며, 장부 정리는 작은 빌더가 맡습니다(바뀌지 않는 음표 ID, 각 음의 연주 방식, 각 음이 그 악기에 샘플이 있는 건반에 있는지 확인).
+1. **쓰기**: 에이전트는 먼저 요청이 무엇을 바라는지 확정한 뒤, 이 곡을 위해 단어 열두 개를 무작위로 뽑고 요청과 열두 단어를 모두 하나의 전체(하나의 장면이나 이야기)로 엮습니다. 요청이 정하지 않은 것, 곧 곡 제목과 형식과 음색은 이 전체가 정합니다. 이어서 계획(무엇이 이 곡을 알아보게 하는지, 절정은 어디에 무엇으로 두는지, 각 섹션에서 무엇을 하는지)을 쓰고, 그다음 프로젝트 파일을 씁니다. 각 음의 음높이와 길이는 악보에, 연주 방식(벨로시티, 타이밍, 떼는 시점)은 따로 기록합니다. 긴 곡은 보통 에이전트가 짧은 Python 스크립트를 써서 만들기 때문에, 보이싱과 베이스 라인, 드럼 패턴을 읽기도 고치기도 쉽습니다. `studio.py start`가 그 첫 버전을 씁니다. 섹션과 파트에 이름이 붙고, 파트마다 악기를 설치된 음원에서 찾아 두며, 장부 정리는 작은 빌더가 맡습니다(바뀌지 않는 음표 ID, 각 음의 연주 방식, 각 음이 그 악기에 샘플이 있는 건반에 있는지 확인). 섹션마다 박자를 바꿀 수 있고, 대부분의 스타일에는 작곡 어휘(`studio.py vocabulary`)가 있어, 공개 자료에 기록된 화성 진행, 종지, 텍스처, 리듬이 모여 있고 에이전트가 골라 쓰거나 변형할 수 있습니다.
 2. **악보 검토**: `review`는 먼저 악보에서 센 표 세 개(섹션마다 울리는 파트, 코드가 바뀌는 빈도, 멜로디의 리듬)를 보여 주고, 악보를 계획과 맞대어 어긋나는 곳을 묻습니다. 파트끼리 계속 울리는 단2도·단9도를 목록으로 보여 주고, 적힌 코드에서 벗어난 음에는 경과음·계류음 같은 비화성음의 이름을 붙여 순차 진행으로 해결되지 않는 음을 묻습니다. 독립된 성부 사이의 연속 5도·8도와 너무 낮은 음역의 좁은 음정도 짚어 줍니다. 모든 질문에는 식별자가 있고, 그것으로 시작하는 서면 결정이 그 질문에 대한 답이 됩니다. 그래서 하나하나가 우연이 아니라 의도한 선택이 됩니다.
-3. **연주**: 연주 모델이 사람이 연주할 때 생기는 어긋남을 더합니다. 연주자마다 타이밍과 음량이 천천히 흔들리고, 베이스는 살짝 뒤에 붙고, 프레이즈에는 둥근 억양이 생기며, 화음의 음들은 동시에 눌리지도 동시에 떼어지지도 않습니다. 샘플링한 멜로디는 레가토로 잇거나 벤딩할 수 있습니다.
+3. **연주**: 연주 모델이 사람이 연주할 때 생기는 어긋남을 더합니다. 연주자마다 타이밍과 음량이 천천히 흔들리고, 베이스는 살짝 뒤에 붙고, 프레이즈에는 둥근 억양이 생기며, 화음의 음들은 동시에 눌리지도 동시에 떼어지지도 않습니다. 샘플링한 멜로디는 레가토로 잇거나 벤딩할 수 있습니다. 새 곡은 렌더링할 때 기본 연주도 적용됩니다(각각 끌 수 있습니다). 모든 파트가 함께 쓰는 템포 흐름이 프레이즈 끝, 각 섹션 앞, 곡의 끝에서 조금 느려지고, 지속음은 부풀어 오르며, 피아노는 화성에 맞춰 페달을 밟고 멜로디를 도드라지게 하고, 기타 화음은 스트럼으로 치고, 드럼의 백비트는 살짝 뒤에 놓입니다. 무엇을 적용했는지는 렌더링 결과에 기록됩니다.
 4. **렌더링**: FluidSynth가 라이선스가 분명한 SoundFont 음원으로 샘플 음원 파트를 각자의 악기로 연주합니다. 일렉트로닉 파트는 내장 신시사이저와 드럼 머신, 또는 Surge XT 신시사이저의 프리셋으로 연주합니다. 일렉트릭 기타와 베이스는 줄마다 따로 연주할 수 있고, 팜 뮤트와 데드 노트도 쓸 수 있으며, 기타용 다섯 가지와 베이스용 한 가지 앰프 음색을 거쳐 소리 냅니다.
-5. **믹싱과 마스터링**: 각 파트는 드럼, 베이스, 리듬, 앙상블, 멜로디 버스와 자동으로 만든 네 가지 리버브를 거쳐, 마스터 처리로 프로젝트의 목표 라우드니스(기본 −16 LUFS, 스트리밍용은 −14 LUFS), 트루 피크 −1 dBTP 이하로 마무리됩니다. 새 믹스 규칙에서는 멜로디가 적어 넣은 음량 가까이에 유지되고, 마스터는 트루 피크 리미터로 마무리됩니다. 관현악곡은 연주자 바로 곁에서 홀의 객석까지 얼마나 가까이 들릴지를 지정할 수 있습니다. 각 파트에는 EQ, 컴프레서, 노이즈 게이트와 이펙트(Surge XT의 리버브, 코러스, 플랜저, 페이저, 로터리 스피커, 디스토션, 딜레이, 테이프, 그래뉼러, 링 모듈레이터, 주파수 시프터, 그리고 그 안에 든 Airwindows 알고리즘 75가지 등)를 따로 걸 수 있고, Surge XT 이펙트를 건 뒤에는 파트가 이펙트에 들어가기 전의 음량으로 돌아옵니다. 각 파트의 처리는 역할과 스타일에 맞춰 한 번만 정하며, 각 도구가 하는 일과 그 스타일에 대해 공개된 자료가 기록한 쓰임새를 담은 카탈로그(`studio.py effects`)에서 고릅니다. 관현악과 오르간 음악은 컴프레서를 거치지 않고 셈여림의 폭을 그대로 살릴 수 있습니다. 일렉트로닉 음악에는 사이드체인 더킹, 템포에 맞춘 딜레이, 필터 스윕, 클럽용으로 크게 만든 마스터를 더할 수 있습니다. 파트를 스테레오 안에서 움직일 수 있고, 각 파트를 머리 둘레의 방향에 놓은 헤드폰용 버전도 함께 만들 수 있습니다.
+5. **믹싱과 마스터링**: 각 파트는 드럼, 베이스, 리듬, 앙상블, 멜로디 버스와 자동으로 만든 네 가지 리버브를 거쳐, 마스터 처리로 프로젝트의 목표 라우드니스(기본 −16 LUFS, 스트리밍용은 −14 LUFS), 트루 피크 −1 dBTP 이하로 마무리됩니다. 새 믹스 규칙에서는 멜로디가 적어 넣은 음량 가까이에 유지되고, 마스터는 트루 피크 리미터로 마무리됩니다. 관현악곡은 연주자 바로 곁에서 홀의 객석까지 얼마나 가까이 들릴지를 지정할 수 있습니다. 각 파트에는 EQ, 컴프레서, 노이즈 게이트와 이펙트(Surge XT의 리버브, 코러스, 플랜저, 페이저, 로터리 스피커, 디스토션, 딜레이, 테이프, 그래뉼러, 링 모듈레이터, 주파수 시프터, 그리고 그 안에 든 Airwindows 알고리즘 75가지 등)를 따로 걸 수 있고, Surge XT 이펙트를 건 뒤에는 파트가 이펙트에 들어가기 전의 음량으로 돌아옵니다. 첫 라운드 전에 에이전트가 모든 파트를 점검해 저음을 어느 파트가 맡을지 정하고, 각 파트의 처리를 역할과 스타일에 맞춰 한 번만 정합니다. 각 도구가 하는 일과 그 스타일에 대해 공개된 자료가 기록한 쓰임새를 담은 카탈로그(`studio.py effects`)에서 고릅니다. 관현악과 오르간 음악은 컴프레서를 거치지 않고 셈여림의 폭을 그대로 살릴 수 있습니다. 일렉트로닉 음악에는 사이드체인 더킹, 템포에 맞춘 딜레이, 필터 스윕, 클럽용으로 크게 만든 마스터를 더할 수 있습니다. 파트를 스테레오 안에서 움직일 수 있고, 각 파트를 머리 둘레의 방향에 놓은 헤드폰용 버전도 함께 만들 수 있습니다.
 6. **측정**: `analyze`는 구간마다 음량, 스펙트럼, 스테레오 이미지, 멜로디가 반주보다 얼마나 앞에 있는지를 재고, 마스터의 음색 균형을 상업 녹음에 대해 공개된 측정값이나 같은 장르의 레퍼런스와 비교합니다. 숫자는 문제가 있는 곳을 가리킬 뿐, 듣는 일을 대신하지는 못합니다.
 
-음 하나를 바꾸면 그 파트만 다시 합성합니다. 음표도 믹스도 바뀌지 않은 파트는 DAW의 프리즈한 트랙처럼 캐시에 있는 처리된 스템을 그대로 씁니다. 렌더링할 때마다 모든 파트로 믹스를 다시 하므로, 공유 리버브와 그 꼬리, 마스터도 변경을 따라갑니다. 수정은 한 번마다 `round` 하나로 합니다. 악보를 검사하고, 드래프트(같은 소리에서 납품에만 필요한 파일을 뺀 것)를 렌더링하고, 측정하고, 이전 회차와 비교하며, 단계마다 짧은 요약을 냅니다. `compare`는 두 렌더링의 차이를 보여 줍니다. 어떤 파트를 다시 합성했는지, 어떤 스템·버스·리버브 리턴이 어디서 얼마나 바뀌었는지입니다.
+음 하나를 바꾸면 그 파트를 다시 합성합니다. 파트가 의존하는 것(자신의 음표, 연주, 믹스, 연주되는 템포, 더킹이 따르는 파트 등)이 하나도 바뀌지 않았으면 DAW의 프리즈한 트랙처럼 캐시에 있는 처리된 스템을 그대로 씁니다. 기본 연주를 쓰는 곡에서는 모든 파트가 함께 쓰는 템포 흐름을 움직이는 수정(멜로디의 음 하나로도 일어날 수 있습니다)이면 다른 파트도 다시 합성합니다. 렌더링할 때마다 모든 파트로 믹스를 다시 하므로, 공유 리버브와 그 꼬리, 마스터도 변경을 따라갑니다. 수정은 한 번마다 `round` 하나로 합니다. 악보를 검사하고, 드래프트(같은 소리에서 납품에만 필요한 파일을 뺀 것)를 렌더링하고, 측정하고, 이전 회차와 비교하며, 단계마다 짧은 요약을 냅니다. `compare`는 두 렌더링의 차이를 보여 줍니다. 어떤 파트를 다시 합성했는지, 어떤 스템·버스·리버브 리턴이 어디서 얼마나 바뀌었는지입니다.
 
 게임용 프로젝트는 루프로 만들 수 있습니다. 렌더링할 때 잔향 꼬리를 루프 시작 부분에 겹쳐 넣고, Godot와 RPG Maker가 읽는 형식으로 루프 지점을 WAV와 Ogg 파일에 기록하고, 섹션마다 큐 포인트를 붙입니다. 루프를 여러 레이어로 나눌 수도 있으며, 모든 레이어를 더하면 원래 믹스가 되므로 게임의 긴장감에 따라 소리를 겹쳐 쌓을 수 있습니다.
 
@@ -233,7 +238,7 @@ GPU도, 계정도, 오디오 모델도 필요 없습니다. 모든 파일은 배
 <details>
 <summary><b>어디까지 되나요</b></summary>
 
-`selfcheck.py`에는 236가지 검사(렌더링 설정이 없으면 186가지)가 있으며, MIDI 왕복 변환과 압축 파일 안전성부터 실제 렌더링까지 포함합니다. 예를 들어 음 하나를 고치면 그 파트만 다시 합성되고 `compare`가 그 음부터, 영향이 닿은 파일에서만 차이를 찾는지, 예전의 단일 리버브 믹스가 이전 릴리스를 비트 단위로 재현하는지, 라우드니스 측정이 BS.1770 기준 음을 −3.01 LUFS로 읽는지 확인합니다. CI에서는 Ubuntu(FluidSynth 2.3, FFmpeg 6.1), macOS(FluidSynth 2.6, FFmpeg 9.0), Windows(고정 버전 FluidSynth 2.6.3, FFmpeg 9.0.2와 Surge XT)에서 렌더링을 포함한 모든 검사를 실행합니다.
+`selfcheck.py`에는 262가지 검사(렌더링 설정이 없으면 210가지)가 있으며, MIDI 왕복 변환과 압축 파일 안전성부터 실제 렌더링까지 포함합니다. 예를 들어 테스트용 곡에서 음 하나를 고치면 그 파트만 다시 합성되고 `compare`가 그 음부터, 영향이 닿은 파일에서만 차이를 찾는지, 예전의 단일 리버브 믹스가 이전 릴리스를 비트 단위로 재현하는지, 라우드니스 측정이 BS.1770 기준 음을 −3.01 LUFS로 읽는지 확인합니다. CI에서는 Ubuntu(FluidSynth 2.3, FFmpeg 6.1), macOS(FluidSynth 2.6, FFmpeg 9.0), Windows(고정 버전 FluidSynth 2.6.3, FFmpeg 9.0.2와 Surge XT)에서 렌더링을 포함한 모든 검사를 실행합니다.
 
 음악으로서 좋은지는 다른 문제이고, 직접 들어 봐야만 알 수 있습니다. 위의 곡들이 이 저장소가 보여 줄 수 있는 가장 좋은 증거입니다.
 
@@ -259,7 +264,7 @@ GPU도, 계정도, 오디오 모델도 필요 없습니다. 모든 파일은 배
 - SFZ 악기는 일부만 읽습니다. 크로스페이드는 전환점으로 바뀌고, 컨트롤러, 필터, 이펙트는 쓰지 않은 것으로 목록에 남습니다.
 - 소리의 수준은 무료 음원에 달려 있습니다. YR 베이스는 벨로시티 레이어가 하나뿐이고, 스트링은 어택이 느린 편이며, 마림바·실로폰·피콜로는 샘플이 듬성듬성합니다. 샘플링한 기타의 벤딩은 샘플 전체의 음정만 바꾸기 때문에 실제 줄처럼 음색이 변하지는 않습니다.
 - 스틸 줄 어쿠스틱 기타, 합창, 그리고 얼후와 베트남 쟁을 뺀 동아시아 악기 음원은 아직 없습니다. 이런 파트는 샘플이 적은 MS Basic의 General MIDI 음색으로 연주됩니다.
-- Surge XT는 오실레이터를 무작위 위상에서 시작하므로, Surge 파트는 합성할 때마다 조금씩 다른 테이크가 됩니다. 렌더 캐시는 파트가 바뀔 때까지 한 테이크를 보관합니다. 템포에 동기화된 딜레이와 LFO는 파트마다 하나의 템포, 즉 그 파트의 음 대부분이 시작되는 악보상의 템포를 따릅니다. 못갖춘마디나 리타르단도로 정해지지 않으며, 중간의 템포 변화도 따라가지 않습니다. 나머지는 매번 똑같이 렌더링됩니다.
+- Surge XT는 오실레이터를 무작위 위상에서 시작하므로, Surge 파트는 합성할 때마다 조금씩 다른 테이크가 됩니다. 렌더 캐시는 합성 입력이 바뀔 때까지 한 테이크를 보관합니다. 템포에 동기화된 딜레이와 LFO는 파트마다 하나의 템포, 즉 그 파트의 음 대부분이 시작되는 악보상의 템포를 따릅니다. 못갖춘마디나 리타르단도로 정해지지 않으며, 중간의 템포 변화도 따라가지 않습니다. 나머지는 매번 똑같이 렌더링됩니다.
 - 에이전트는 소리를 듣지 못합니다. `review`와 `analyze`는 문제가 있는 곳을 찾을 뿐이고, 결과는 사람이 들어야 합니다. 스킬은 들었다고 절대 말하지 않도록 에이전트에게 요구합니다.
 - 신시사이저나 이펙트 파트가 많은 긴 곡은 메모리를 많이 씁니다. 동시에 렌더링하는 파트마다 최대 약 2 GB이며, 여유 메모리가 부족하면 렌더러가 동시에 처리하는 파트 수를 자동으로 줄입니다(`--jobs`로 지정할 수도 있습니다).
 - Linux와 macOS에서는 시스템의 FluidSynth와 FFmpeg를 쓰기 때문에, 고정 버전을 쓰는 Windows와 샘플 단위로 조금 다를 수 있습니다.
